@@ -1,7 +1,7 @@
-## [User interface for converting (index file)](http://michaelbelgium.me/ytconverter/)
+## [Demo](https://youtube.michaelbelgium.me)
 
 ## Download/convert
-`https://michaelbelgium.me/ytconverter/convert.php?youtubelink=https://www.youtube.com/watch?v=gUJKs1m7Y8M`
+`https://youtube.michaelbelgium.me/convert.php?youtubelink=https://www.youtube.com/watch?v=gUJKs1m7Y8M`
 
 ```JSON
 {
@@ -22,7 +22,7 @@
 
 ## Search
 
-`https://michaelbelgium.me/ytconverter/search.php?q=belgium&max_results=5`
+`https://youtube.michaelbelgium.me/search.php?q=belgium&max_results=5`
 
 ```JSON
 {
