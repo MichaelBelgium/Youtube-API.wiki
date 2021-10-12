@@ -1,7 +1,7 @@
-## [Demo](https://youtube.michaelbelgium.me)
+## [Demo](https://michaelbelgium.me/ytconverter)
 
 ## Download/convert
-`https://youtube.michaelbelgium.me/convert.php?youtubelink=https://www.youtube.com/watch?v=gUJKs1m7Y8M`
+`https://michaelbelgium.me/ytconverter/convert.php?youtubelink=https://www.youtube.com/watch?v=gUJKs1m7Y8M`
 
 ```JSON
 {
@@ -22,7 +22,7 @@
 
 ## Search
 
-`https://youtube.michaelbelgium.me/search.php?q=belgium&max_results=5`
+`https://michaelbelgium.me/ytconverter/search.php?q=belgium&max_results=5`
 
 ```JSON
 {
