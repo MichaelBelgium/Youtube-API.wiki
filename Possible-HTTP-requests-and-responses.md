@@ -64,3 +64,26 @@ No error
 | error	| boolean	| Whether or not an error occured |
 | message	| string	| An error message |
 | results	| array	| An array with MAX_RESULTS entries. Each entry has: the video id, the channel name of the video, the video title and the full url to the video |
+
+# `GET` - `info.php`
+
+Retrieve information about any youtube video.
+
+| Parameter		| Required	| Type | Description |
+|-----------|----------|-------------|-------------|
+| q(uery)	| Yes	| string | A video id or link |
+
+Response (200)
+
+| Parameter	| Type | Description |
+|-----------|-------------|-------------|
+| error	| false |  Whether or not an error occured |
+| id | string | The video id |
+| url | string | The video url |
+| channel_url | string | The url of the youtube channel the video is from |
+| channel_id | string | The id of the channel |
+| channel | string | The name of the channel |
+| title | string | The video title |
+| duration | integer | The length of the video in seconds |
+| description | string | The video description |
+| published_at | string | ISO formatted publish date |
