@@ -10,6 +10,7 @@
 | endAt | No | integer | End time in seconds for trimming the video. Specifies the point where the trimmed video should stop |
 
 Allowed url formats
+
 ```
 youtube.com/v/{vidid}
 youtube.com/vi/{vidid}
@@ -19,6 +20,10 @@ youtube.com/watch?v={vidid}
 youtube.com/watch?vi={vidid}
 youtu.be/{vidid}
 ```
+
+On the `index.php` page you can also use links
+* with the `t` parameter. The "startAt" field will automaticly be filled in with the value.
+* with `start` and `end` parameter. The "startAt" and "endAt" fields will be filled in automaticly with the corresponding values.
 
 ### Possible JSON response(s)
 
