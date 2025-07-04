@@ -2,12 +2,12 @@
 
 ## *Convert a video*
 
-| Parameter		| Required	| Type | Description |
+| Parameter | Required | Type | Description |
 |-----------|----------|-------------|-------------|
-| youtubelink	| Yes	| string |  The full youtubelink of the video you want to download.  |
+| youtubelink	| Yes	| string | The full youtubelink of the video you want to download.  |
 | format | No | string | The format to download. Allowed formats: mp3, mp4. Default: mp3 |
-| delete | No | string | The youtubeid of which you want it to be deleted from storage on the server |
-
+| startAt | No | integer | Start time in seconds for trimming the video. Specifies the point where the trimmed video should begin |
+| endAt | No | integer | End time in seconds for trimming the video. Specifies the point where the trimmed video should stop |
 
 Allowed url formats
 ```
@@ -44,10 +44,10 @@ No error
 
 ## *Delete a downloaded video*
 
-| Parameter		| Required	| Type | Description |
+| Parameter | Required | Type | Description |
 |-----------|----------|-------------|-------------|
-| delete | Yes | string | The youtubeid that has to be deleted from storage on the server |
-| format | No | string | The format of the video that has to be deleted. Allowed formats: mp3, mp4. Default: all |
+| format | No | string | The format to delete. Allowed formats: mp3, mp4. Default: both |
+| delete | No | string | The youtubeid of which you want it to be deleted from storage on the server |
 
 # `GET` - `search.php`
 
